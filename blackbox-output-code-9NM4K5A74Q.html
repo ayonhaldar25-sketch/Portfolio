@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayon Haldar's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 3D Scene -->
+        <div class="scene">
+            <div class="cube">
+                <!-- Front Face: Hero -->
+                <div class="face front">
+                    <div class="hero">
+                        <h1>Ayon Haldar</h1>
+                        <p>15 Years Old | Passionate in Coding, AI, and Video Editing</p>
+                        <button class="explore-btn" onclick="rotateCube('show-about')">Explore My World</button>
+                    </div>
+                </div>
+                <!-- Back Face: About -->
+                <div class="face back">
+                    <div class="about">
+                        <h2>About Me</h2>
+                        <p>Hi! I'm Ayon, a 15-year-old enthusiast diving deep into the worlds of coding, artificial intelligence, and video editing. I love creating innovative projects and bringing ideas to life through technology.</p>
+                        <button class="back-btn" onclick="rotateCube('show-hero')">Back</button>
+                    </div>
+                </div>
+                <!-- Right Face: Skills -->
+                <div class="face right">
+                    <div class="skills">
+                        <h2>My Skills</h2>
+                        <div class="skill-list">
+                            <div class="skill">
+                                <i class="fas fa-code"></i>
+                                <h3>Coding</h3>
+                                <p>Proficient in HTML, CSS, JS, and more.</p>
+                            </div>
+                            <div class="skill">
+                                <i class="fas fa-brain"></i>
+                                <h3>AI</h3>
+                                <p>Exploring machine learning and AI tools.</p>
+                            </div>
+                            <div class="skill">
+                                <i class="fas fa-video"></i>
+                                <h3>Video Editing</h3>
+                                <p>Creating stunning visuals with editing software.</p>
+                            </div>
+                        </div>
+                        <button class="back-btn" onclick="rotateCube('show-hero')">Back</button>
+                    </div>
+                </div>
+                <!-- Left Face: Projects -->
+                <div class="face left">
+                    <div class="projects">
+                        <h2>My Projects</h2>
+                        <div class="project-list">
+                            <div class="project">
+                                <h3>AI Chatbot</h3>
+                                <p>A simple AI-powered chatbot built with Python.</p>
+                            </div>
+                            <div class="project">
+                                <h3>Video Montage</h3>
+                                <p>A creative video edit showcasing my editing skills.</p>
+                            </div>
+                            <div class="project">
+                                <h3>Web Portfolio</h3>
+                                <p>This very website you're viewing!</p>
+                            </div>
+                        </div>
+                        <button class="back-btn" onclick="rotateCube('show-hero')">Back</button>
+                    </div>
+                </div>
+                <!-- Top Face: Contact -->
+                <div class="face top">
+                    <div class="contact">
+                        <h2>Contact Me</h2>
+                        <p>Email: ayonhaldar@example.com</p>
+                        <p>GitHub: <a href="#">github.com/ayonhaldar</a></p>
+                        <p>LinkedIn: <a href="#">linkedin.com/in/ayonhaldar</a></p>
+                        <button class="back-btn" onclick="rotateCube('show-hero')">Back</button>
+                    </div>
+                </div>
+                <!-- Bottom Face: Fun Fact -->
+                <div class="face bottom">
+                    <div class="fun-fact">
+                        <h2>Fun Fact</h2>
+                        <p>I started coding at 12 and have built over 20 projects!</p>
+                        <button class="back-btn" onclick="rotateCube('show-hero')">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
